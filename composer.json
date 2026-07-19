@@ -2,7 +2,7 @@
     "name": "ochen-studio/mdash",
     "description": "PHP версия типографа Муравьева",
     "keywords": ["типограф", "Муравьев", "typograph", "russian", "русский"],
-    "license": "Public Domain",
+    "license": "proprietary",
     "require": {},
     "autoload": {
         "psr-4": {
